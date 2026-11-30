@@ -20,6 +20,7 @@
     "platform": {
       "device": "ibm_miami",
       "device_metadata": {
+        "hardware_manufacturer": "ibm",
         "num_qubits": 120,
         "simulator": false,
         "version": "1.0.3"
