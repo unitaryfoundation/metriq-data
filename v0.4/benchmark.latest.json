@@ -4430,6 +4430,7 @@
     "provider": "ibm",
     "device": "ibm_brisbane",
     "device_metadata": {
+      "hardware_manufacturer": "ibm",
       "num_qubits": 127,
       "simulator": false,
       "version": "1.1.235"
@@ -5185,6 +5186,7 @@
     "provider": "origin",
     "device": "72",
     "device_metadata": {
+      "hardware_manufacturer": "originq",
       "num_qubits": 72,
       "simulator": false
     },

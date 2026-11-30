@@ -991,6 +991,7 @@
     "provider": "ibm",
     "device": "ibm_boston",
     "device_metadata": {
+      "hardware_manufacturer": "ibm",
       "num_qubits": 156,
       "simulator": false,
       "version": "1.0.4"
@@ -3606,6 +3607,7 @@
     "provider": "ibm",
     "device": "ibm_pittsburgh",
     "device_metadata": {
+      "hardware_manufacturer": "ibm",
       "num_qubits": 156,
       "simulator": false,
       "version": "1.0.16"
@@ -4432,6 +4434,7 @@
     "provider": "ibm",
     "device": "ibm_torino",
     "device_metadata": {
+      "hardware_manufacturer": "ibm",
       "num_qubits": 133,
       "simulator": false,
       "version": "1.0.108"
@@ -4810,6 +4813,7 @@
     "provider": "origin",
     "device": "wukong_72",
     "device_metadata": {
+      "hardware_manufacturer": "originq",
       "num_qubits": 72,
       "simulator": false
     },
@@ -4911,6 +4915,7 @@
     "provider": "quantinuum",
     "device": "H2-2",
     "device_metadata": {
+      "hardware_manufacturer": "quantinuum",
       "num_qubits": 56,
       "simulator": false,
       "version": "0.54.0"

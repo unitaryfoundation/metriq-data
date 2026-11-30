@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T17:26:28.069645Z",
+  "generated_at": "2026-11-30T14:04:14.758600Z",
   "provider": "ibm",
   "device": "ibm_pittsburgh",
   "first_seen": "2025-10-19T14:06:47.295695Z",
@@ -7,6 +7,7 @@
   "runs": 42,
   "current": {
     "device_metadata": {
+      "hardware_manufacturer": "ibm",
       "num_qubits": 156,
       "simulator": false,
       "version": "1.0.16"
@@ -26,6 +27,7 @@
     },
     {
       "device_metadata": {
+        "hardware_manufacturer": "ibm",
         "num_qubits": 156,
         "simulator": false,
         "version": "1.0.16"

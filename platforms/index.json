@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T17:26:28.069645Z",
+  "generated_at": "2026-11-30T14:04:14.758600Z",
   "platforms": [
     {
       "provider": "aws",
@@ -53,7 +53,7 @@
       "first_seen": "2025-11-26T17:36:24.168223Z",
       "last_seen": "2026-02-18T20:46:15.410019Z",
       "runs": 44,
-      "metadata_variants": 1
+      "metadata_variants": 2
     },
     {
       "provider": "ibm",
@@ -75,7 +75,7 @@
       "first_seen": "2026-11-19T09:12:15.578443Z",
       "last_seen": "2026-11-19T09:16:48.458193Z",
       "runs": 21,
-      "metadata_variants": 1
+      "metadata_variants": 2
     },
     {
       "provider": "ibm",
@@ -91,7 +91,7 @@
       "first_seen": "2025-10-19T14:07:54.145729Z",
       "last_seen": "2026-08-20T19:09:51.502860Z",
       "runs": 42,
-      "metadata_variants": 1
+      "metadata_variants": 2
     },
     {
       "provider": "ibm",
@@ -107,7 +107,7 @@
       "first_seen": "2026-04-16T17:50:27.852812Z",
       "last_seen": "2026-08-20T19:33:46.819022Z",
       "runs": 21,
-      "metadata_variants": 1
+      "metadata_variants": 2
     },
     {
       "provider": "ibm",
@@ -115,7 +115,7 @@
       "first_seen": "2026-09-11T15:29:00.272599Z",
       "last_seen": "2026-09-11T15:33:56.601609Z",
       "runs": 21,
-      "metadata_variants": 1
+      "metadata_variants": 2
     },
     {
       "provider": "ibm",
@@ -131,7 +131,7 @@
       "first_seen": "2025-10-19T14:10:17.439739Z",
       "last_seen": "2026-02-19T13:41:42.470983Z",
       "runs": 44,
-      "metadata_variants": 6
+      "metadata_variants": 7
     },
     {
       "provider": "local",
@@ -147,7 +147,7 @@
       "first_seen": "2025-11-18T21:25:22.860294Z",
       "last_seen": "2025-11-18T21:30:27.406957Z",
       "runs": 12,
-      "metadata_variants": 1,
+      "metadata_variants": 2,
       "lifecycle": {
         "status": "retired",
         "effective_at": "2026-04-09"
@@ -171,7 +171,7 @@
       "first_seen": "2026-04-17T12:42:24.365241Z",
       "last_seen": "2026-09-04T11:50:40.641913Z",
       "runs": 9,
-      "metadata_variants": 1
+      "metadata_variants": 2
     },
     {
       "provider": "origin",
@@ -179,7 +179,7 @@
       "first_seen": "2025-10-19T18:03:21.613568Z",
       "last_seen": "2026-01-16T09:11:43.791982Z",
       "runs": 6,
-      "metadata_variants": 1,
+      "metadata_variants": 2,
       "lifecycle": {
         "status": "retired",
         "effective_at": "2026-04-09"
@@ -191,7 +191,7 @@
       "first_seen": "2025-11-10T17:58:46.904168Z",
       "last_seen": "2026-03-02T10:12:45.251530Z",
       "runs": 15,
-      "metadata_variants": 1,
+      "metadata_variants": 2,
       "lifecycle": {
         "status": "retired",
         "effective_at": "2026-04-09"
@@ -203,7 +203,7 @@
       "first_seen": "2025-12-04T07:20:31.261700Z",
       "last_seen": "2026-01-23T17:05:44.697182Z",
       "runs": 18,
-      "metadata_variants": 2
+      "metadata_variants": 3
     }
   ],
   "baseline": {

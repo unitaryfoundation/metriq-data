@@ -1105,6 +1105,7 @@
     "provider": "ibm",
     "device": "ibm_phoenix",
     "device_metadata": {
+      "hardware_manufacturer": "ibm",
       "num_qubits": 120,
       "simulator": false,
       "version": "1.0.0"
@@ -1427,6 +1428,7 @@
     "provider": "origin",
     "device": "WK_C180",
     "device_metadata": {
+      "hardware_manufacturer": "originq",
       "num_qubits": 180,
       "simulator": false
     }
