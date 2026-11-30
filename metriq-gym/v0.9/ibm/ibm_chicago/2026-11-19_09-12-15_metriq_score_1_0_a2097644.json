@@ -3905,6 +3905,7 @@
     "platform": {
       "device": "ibm_chicago",
       "device_metadata": {
+        "hardware_manufacturer": "ibm",
         "num_qubits": 120,
         "simulator": false,
         "version": "1.0.0"

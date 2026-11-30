@@ -242,6 +242,7 @@
     "platform": {
       "device": "WK_C180",
       "device_metadata": {
+        "hardware_manufacturer": "originq",
         "num_qubits": 180,
         "simulator": false
       },

@@ -17,6 +17,7 @@
     "platform": {
       "device": "WK_C102-2",
       "device_metadata": {
+        "hardware_manufacturer": "originq",
         "num_qubits": 102,
         "simulator": false
       },

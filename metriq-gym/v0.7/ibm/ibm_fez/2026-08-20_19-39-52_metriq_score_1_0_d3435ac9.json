@@ -120,6 +120,7 @@
     "platform": {
       "device": "ibm_fez",
       "device_metadata": {
+        "hardware_manufacturer": "ibm",
         "num_qubits": 156,
         "simulator": false,
         "version": "1.3.37"

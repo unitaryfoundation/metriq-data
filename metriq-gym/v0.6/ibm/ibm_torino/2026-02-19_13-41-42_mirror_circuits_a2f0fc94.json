@@ -23,6 +23,7 @@
     "platform": {
       "device": "ibm_torino",
       "device_metadata": {
+        "hardware_manufacturer": "ibm",
         "num_qubits": 133,
         "simulator": false,
         "version": "1.0.108"
