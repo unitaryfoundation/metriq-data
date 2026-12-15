@@ -11,6 +11,16 @@
       }
     },
     {
+      "provider": "ibm",
+      "device": "ibm_marrakesh",
+      "lifecycle": {
+        "status": "retired",
+        "effective_at": "2026-12-15",
+        "source_url": "https://quantum.cloud.ibm.com/notifications?id=1797350738530",
+        "source_label": "IBM retirement announcement"
+      }
+    },
+    {
       "provider": "aws",
       "device": "rigetti_ankaa-3",
       "lifecycle": {
