@@ -7,24 +7,22 @@ on:
       - Cleanup metriq-data preview
     types: [completed]
 
-permissions:
-  actions: read
-  contents: write
-  pages: write
-  id-token: write
-  issues: write
-  pull-requests: write
-
 concurrency:
   group: metriq-data-pages
   queue: max
 
 jobs:
-  deploy:
+  build:
     if: ${{ github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'pull_request' }}
-    environment:
-      name: github-pages
-      url: ${{ steps.pages-deployment.outputs.page_url }}
+    permissions:
+      actions: read
+      contents: write
+      pages: read
+      pull-requests: read
+    outputs:
+      operation: ${{ steps.metadata.outputs.operation }}
+      pr_number: ${{ steps.metadata.outputs.pr_number }}
+      preview_sha: ${{ steps.metadata.outputs.preview_sha }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout trusted deployment workflow
@@ -217,28 +215,40 @@ jobs:
         with:
           path: pages-site
 
+  # A lookup immediately after upload can miss the artifact (actions/deploy-pages#451).
+  deploy:
+    needs: build
+    if: ${{ needs.build.outputs.operation == 'deploy' || needs.build.outputs.operation == 'remove' }}
+    permissions:
+      pages: write
+      id-token: write
+      pull-requests: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages-deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Publish assembled Pages site
-        if: ${{ steps.metadata.outputs.operation != 'none' }}
         id: pages-deployment
         uses: actions/deploy-pages@v4
 
       - name: Post preview link
-        if: ${{ steps.metadata.outputs.operation == 'deploy' }}
+        if: ${{ needs.build.outputs.operation == 'deploy' }}
         uses: marocchino/sticky-pull-request-comment@67d0dec7b07ed060a405f9b2a64b8ab319fdd7db # v2.9.2
         with:
-          number: ${{ steps.metadata.outputs.pr_number }}
+          number: ${{ needs.build.outputs.pr_number }}
           header: metriq-data-preview
           message: |
             ## Metriq data preview
 
-            [Open this PR's data in the production Metriq UI](https://unitaryfoundation.github.io/metriq-data/pr-preview/pr-${{ steps.metadata.outputs.pr_number }}/)
+            [Open this PR's data in the production Metriq UI](https://unitaryfoundation.github.io/metriq-data/pr-preview/pr-${{ needs.build.outputs.pr_number }}/)
 
-            Built from merge revision `${{ steps.metadata.outputs.preview_sha }}`. The preview is isolated from `metriq.info` and does not change production data.
+            Built from merge revision `${{ needs.build.outputs.preview_sha }}`. The preview is isolated from `metriq.info` and does not change production data.
 
       - name: Remove preview link
-        if: ${{ steps.metadata.outputs.operation == 'remove' }}
+        if: ${{ needs.build.outputs.operation == 'remove' }}
         uses: marocchino/sticky-pull-request-comment@67d0dec7b07ed060a405f9b2a64b8ab319fdd7db # v2.9.2
         with:
-          number: ${{ steps.metadata.outputs.pr_number }}
+          number: ${{ needs.build.outputs.pr_number }}
           header: metriq-data-preview
           delete: true
