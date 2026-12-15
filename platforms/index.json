@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:37:10.477309Z",
+  "generated_at": "2026-12-15T18:33:05.438192Z",
   "platforms": [
     {
       "provider": "aws",
@@ -99,7 +99,13 @@
       "first_seen": "2025-10-19T14:09:40.351936Z",
       "last_seen": "2026-08-14T11:22:25.304183Z",
       "runs": 42,
-      "metadata_variants": 4
+      "metadata_variants": 4,
+      "lifecycle": {
+        "status": "retired",
+        "effective_at": "2026-12-15",
+        "source_url": "https://quantum.cloud.ibm.com/notifications?id=1797350738530",
+        "source_label": "IBM retirement announcement"
+      }
     },
     {
       "provider": "ibm",
