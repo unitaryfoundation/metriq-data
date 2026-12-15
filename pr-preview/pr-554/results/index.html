@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quantum Computer Benchmark Results | Metriq</title>
+    <meta name="description" content="Explore quantum computer benchmark results from Metriq. Find device measurements, benchmark configurations, normalized scores and the public dataset." />
+    <link rel="canonical" href="https://metriq.info/results/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Metriq" />
+    <meta property="og:title" content="Quantum Computer Benchmark Results | Metriq" />
+    <meta property="og:description" content="Explore quantum computer benchmark results from Metriq. Find device measurements, benchmark configurations, normalized scores and the public dataset." />
+    <meta property="og:url" content="https://metriq.info/results/" />
+    <meta property="og:image" content="https://metriq.info/public/metriq_logo_horizontal.png" />
+    <meta property="og:image:alt" content="Metriq logo" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../public/favicon.ico" sizes="any" />
+    <link rel="stylesheet" href="../styles.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Metriq quantum computer benchmark results","description":"Community-contributed quantum computer benchmark runs with device and provider identifiers, timestamps, workload parameters and benchmark measurements.","url":"https://metriq.info/results/","dateModified":"2026-11-30","temporalCoverage":"2025-09-23/2026-11-19","keywords":["quantum computer benchmarks","quantum hardware","Metriq","BSEQ","CLOPS","EPLG","Linear Ramp QAOA","Mirror Circuits","QML Kernel","Quantum Fourier Transform","WIT"],"variableMeasured":[{"@type":"PropertyValue","name":"fraction_connected","measurementTechnique":"BSEQ"},{"@type":"PropertyValue","name":"largest_connected_size","measurementTechnique":"BSEQ"},{"@type":"PropertyValue","name":"score","measurementTechnique":"BSEQ"},{"@type":"PropertyValue","name":"clops_score","measurementTechnique":"CLOPS"},{"@type":"PropertyValue","name":"score","measurementTechnique":"CLOPS"},{"@type":"PropertyValue","name":"chain_eplgs","measurementTechnique":"EPLG"},{"@type":"PropertyValue","name":"chain_lengths","measurementTechnique":"EPLG"},{"@type":"PropertyValue","name":"eplg_10","measurementTechnique":"EPLG"},{"@type":"PropertyValue","name":"eplg_100","measurementTechnique":"EPLG"},{"@type":"PropertyValue","name":"eplg_20","measurementTechnique":"EPLG"},{"@type":"PropertyValue","name":"eplg_50","measurementTechnique":"EPLG"},{"@type":"PropertyValue","name":"score","measurementTechnique":"EPLG"},{"@type":"PropertyValue","name":"approx_ratio","measurementTechnique":"Linear Ramp QAOA"},{"@type":"PropertyValue","name":"effective_approx_ratio","measurementTechnique":"Linear Ramp QAOA"},{"@type":"PropertyValue","name":"random_approx_ratio","measurementTechnique":"Linear Ramp QAOA"},{"@type":"PropertyValue","name":"score","measurementTechnique":"Linear Ramp QAOA"},{"@type":"PropertyValue","name":"polarization","measurementTechnique":"Mirror Circuits"},{"@type":"PropertyValue","name":"score","measurementTechnique":"Mirror Circuits"},{"@type":"PropertyValue","name":"success_probability","measurementTechnique":"Mirror Circuits"},{"@type":"PropertyValue","name":"accuracy_score","measurementTechnique":"QML Kernel"},{"@type":"PropertyValue","name":"score","measurementTechnique":"QML Kernel"},{"@type":"PropertyValue","name":"accuracy_score","measurementTechnique":"Quantum Fourier Transform"},{"@type":"PropertyValue","name":"score","measurementTechnique":"Quantum Fourier Transform"},{"@type":"PropertyValue","name":"expectation_value","measurementTechnique":"WIT"},{"@type":"PropertyValue","name":"score","measurementTechnique":"WIT"}],"isAccessibleForFree":true,"citation":"https://arxiv.org/abs/2603.08680","license":"https://creativecommons.org/licenses/by/4.0/","publisher":{"@type":"Organization","name":"Unitary Foundation","url":"https://unitary.foundation/"},"distribution":{"@type":"DataDownload","contentUrl":"https://unitaryfoundation.github.io/metriq-data/benchmark.latest.json","encodingFormat":"application/json"}}</script>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="nav reading-nav" aria-label="Site navigation">
+        <a class="brand" href="../" aria-label="Metriq home">
+          <img class="brand__logo" src="../public/metriq_logo_horizontal_transparent.png" alt="Metriq" />
+        </a>
+        <div class="reading-links">
+          <a href="../">Platform scores</a>
+          <a href="../results/" aria-current="page">Results</a>
+        </div>
+      </nav>
+      <main id="main-content" class="reading-page">
+        <h1>Quantum computer benchmark results</h1>
+    <p>Explore <a href="#sample-heading">recent measurements</a> submitted by the Metriq community. The <a href="../#view=results&amp;results_tab=table&amp;records=latest">interactive results table</a> lets you filter by benchmark, device and access provider.</p>
+    <section aria-labelledby="leaderboard">
+    <h2 id="leaderboard">Metriq Score leaderboard</h2>
+    <p>This ranking uses the best recorded result for each benchmark configuration as of <time datetime="2026-11-30">2026-11-30</time>. Coverage shows the share of runnable benchmarks with results. Select a device for its score breakdown or <a href="../#view=platforms&amp;records=all-time">compare devices on the interactive leaderboard</a>.</p>
+    <div class="reading-table leaderboard" role="region" aria-labelledby="leaderboard" tabindex="0">
+      <table>
+        <thead><tr>
+          <th scope="col">Device</th><th scope="col" aria-sort="descending">Metriq Score</th>
+          <th scope="col">Coverage</th><th scope="col">Qubits</th>
+          <th scope="col">Access provider</th><th scope="col">Manufacturer</th>
+        </tr></thead>
+        <tbody><tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=ibm&amp;device=ibm_boston&amp;records=all-time">ibm_boston</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">304.18</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:100.0%"></span></span></div></td>
+    <td>100%</td>
+    <td>156</td>
+    <td>ibm</td>
+    <td>ibm</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=ibm&amp;device=ibm_chicago&amp;records=all-time">ibm_chicago</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">287.40</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:94.5%"></span></span></div></td>
+    <td>100%</td>
+    <td>120</td>
+    <td>ibm</td>
+    <td>ibm</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=ibm&amp;device=ibm_phoenix&amp;records=all-time">ibm_phoenix</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">269.21</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:88.5%"></span></span></div></td>
+    <td>100%</td>
+    <td>120</td>
+    <td>ibm</td>
+    <td>ibm</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=ibm&amp;device=ibm_kingston&amp;records=all-time">ibm_kingston</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">245.39</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:80.7%"></span></span></div></td>
+    <td>100%</td>
+    <td>156</td>
+    <td>ibm</td>
+    <td>ibm</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=ibm&amp;device=ibm_pittsburgh&amp;records=all-time">ibm_pittsburgh</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">182.66</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:60.0%"></span></span></div></td>
+    <td>100%</td>
+    <td>156</td>
+    <td>ibm</td>
+    <td>ibm</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=quantinuum&amp;device=H2-2&amp;records=all-time">H2-2</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">129.58</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:42.6%"></span></span></div></td>
+    <td>76%</td>
+    <td>56</td>
+    <td>quantinuum</td>
+    <td>quantinuum</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=ibm&amp;device=ibm_fez&amp;records=all-time">ibm_fez</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">127.04</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:41.8%"></span></span></div></td>
+    <td>100%</td>
+    <td>156</td>
+    <td>ibm</td>
+    <td>ibm</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=ibm&amp;device=ibm_marrakesh&amp;records=all-time">ibm_marrakesh</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">126.32</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:41.5%"></span></span></div></td>
+    <td>100%</td>
+    <td>156</td>
+    <td>ibm</td>
+    <td>ibm</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=ibm&amp;device=ibm_torino&amp;records=all-time">ibm_torino</a><span class="device-badge baseline-badge">Baseline</span></th>
+    <td><div class="scorecell"><span class="scorecell__value">100.00</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:32.9%"></span></span></div></td>
+    <td>100%</td>
+    <td>133</td>
+    <td>ibm</td>
+    <td>ibm</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=ibm&amp;device=ibm_miami&amp;records=all-time">ibm_miami</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">85.36</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:28.1%"></span></span></div></td>
+    <td>100%</td>
+    <td>120</td>
+    <td>ibm</td>
+    <td>ibm</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=aws&amp;device=iqm_garnet&amp;records=all-time">iqm_garnet</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">52.85</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:17.4%"></span></span></div></td>
+    <td>94%</td>
+    <td>20</td>
+    <td>aws</td>
+    <td>iqm</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=ibm&amp;device=ibm_brisbane&amp;records=all-time">ibm_brisbane</a><span class="device-badge status-badge--retired">Retired</span></th>
+    <td><div class="scorecell"><span class="scorecell__value">14.06</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:4.6%"></span></span></div></td>
+    <td>14%</td>
+    <td>127</td>
+    <td>ibm</td>
+    <td>ibm</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=aws&amp;device=iqm_emerald&amp;records=all-time">iqm_emerald</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">12.66</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:4.2%"></span></span></div></td>
+    <td>57%</td>
+    <td>54</td>
+    <td>aws</td>
+    <td>iqm</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=aws&amp;device=rigetti_cepheus-1-108q&amp;records=all-time">rigetti_cepheus-1-108q</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">6.50</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:2.1%"></span></span></div></td>
+    <td>79%</td>
+    <td>107</td>
+    <td>aws</td>
+    <td>rigetti</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=origin&amp;device=wukong_72&amp;records=all-time">wukong_72</a><span class="device-badge status-badge--retired">Retired</span></th>
+    <td><div class="scorecell"><span class="scorecell__value">2.02</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:0.7%"></span></span></div></td>
+    <td>41%</td>
+    <td>72</td>
+    <td>origin</td>
+    <td>originq</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=aws&amp;device=ionq_forte-1&amp;records=all-time">ionq_forte-1</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">1.85</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:0.6%"></span></span></div></td>
+    <td>11%</td>
+    <td>36</td>
+    <td>aws</td>
+    <td>ionq</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=origin&amp;device=WK_C180&amp;records=all-time">WK_C180</a></th>
+    <td><div class="scorecell"><span class="scorecell__value">1.05</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:0.3%"></span></span></div></td>
+    <td>28%</td>
+    <td>180</td>
+    <td>origin</td>
+    <td>originq</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=origin&amp;device=wukong_102&amp;records=all-time">wukong_102</a><span class="device-badge status-badge--retired">Retired</span></th>
+    <td><div class="scorecell"><span class="scorecell__value">0.87</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:0.3%"></span></span></div></td>
+    <td>21%</td>
+    <td>102</td>
+    <td>origin</td>
+    <td>originq</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=origin&amp;device=72&amp;records=all-time">72</a><span class="device-badge status-badge--retired">Retired</span></th>
+    <td><div class="scorecell"><span class="scorecell__value">0.79</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:0.3%"></span></span></div></td>
+    <td>11%</td>
+    <td>72</td>
+    <td>origin</td>
+    <td>originq</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=aws&amp;device=rigetti_ankaa-3&amp;records=all-time">rigetti_ankaa-3</a><span class="device-badge status-badge--retired">Retired</span></th>
+    <td><div class="scorecell"><span class="scorecell__value">0.66</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:0.2%"></span></span></div></td>
+    <td>5%</td>
+    <td>82</td>
+    <td>aws</td>
+    <td>rigetti</td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=platforms&amp;provider=origin&amp;device=WK_C102-2&amp;records=all-time">WK_C102-2</a><span class="device-badge status-badge--retired">Retired</span></th>
+    <td><div class="scorecell"><span class="scorecell__value">0.24</span><span class="scorebar" aria-hidden="true"><span class="scorebar__fill" style="width:0.1%"></span></span></div></td>
+    <td>4%</td>
+    <td>102</td>
+    <td>origin</td>
+    <td>originq</td>
+  </tr></tbody>
+      </table>
+    </div>
+  </section>
+    <section aria-labelledby="sample-heading">
+      <h2 id="sample-heading">Recent measurements by benchmark</h2>
+      <p>This snapshot shows the most recent completed hardware run with measurements for each benchmark, through <time datetime="2026-11-19">2026-11-19</time>. Select a benchmark to open its matching run in the interactive table.</p>
+      <div class="reading-table" role="region" aria-label="Recent measurements" tabindex="0">
+    <table>
+      <thead><tr><th scope="col">Benchmark</th><th scope="col">Device</th><th scope="col">Access provider</th><th scope="col">Workload size</th><th scope="col">Raw result</th><th scope="col">Normalized run score</th><th scope="col">Run date (UTC)</th></tr></thead>
+      <tbody><tr>
+    <th scope="row"><a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_chicago&amp;results_benchmark=BSEQ&amp;results_timestamp=2026-11-19T09%3A12%3A15.578443%2B00%3A00">BSEQ</a></th>
+    <td>ibm_chicago</td>
+    <td>ibm</td>
+    <td>All colors</td>
+    <td class="raw-result"><data value="120">120</data></td>
+    <td>92.92</td>
+    <td><time datetime="2026-11-19">2026-11-19</time></td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_chicago&amp;results_benchmark=CLOPS&amp;results_timestamp=2026-11-19T09%3A16%3A18.958681%2B00%3A00">CLOPS</a></th>
+    <td>ibm_chicago</td>
+    <td>ibm</td>
+    <td>100 qubits · 100 layers</td>
+    <td class="raw-result"><data value="2884204.9400662216">2,884,200</data></td>
+    <td>834.38</td>
+    <td><time datetime="2026-11-19">2026-11-19</time></td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_chicago&amp;results_benchmark=EPLG&amp;results_timestamp=2026-11-19T09%3A15%3A50.750319%2B00%3A00">EPLG</a></th>
+    <td>ibm_chicago</td>
+    <td>ibm</td>
+    <td>100 qubits</td>
+    <td class="raw-result"><data value="0.0035565963361638975">0.0035566</data> eplg_10<br><data value="0.004961783101858908">0.0049618</data> eplg_20<br><data value="0.012212934206009218">0.012213</data> eplg_50<br><data value="0.015442955200532515">0.015443</data> eplg_100</td>
+    <td>326.11</td>
+    <td><time datetime="2026-11-19">2026-11-19</time></td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_chicago&amp;results_benchmark=Linear+Ramp+QAOA&amp;results_timestamp=2026-11-19T09%3A16%3A41.756989%2B00%3A00">Linear Ramp QAOA</a></th>
+    <td>ibm_chicago</td>
+    <td>ibm</td>
+    <td>100 qubits</td>
+    <td class="raw-result"><data value="0.46797912422318333">0.46798</data></td>
+    <td>102.63</td>
+    <td><time datetime="2026-11-19">2026-11-19</time></td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_chicago&amp;results_benchmark=Mirror+Circuits&amp;results_timestamp=2026-11-19T09%3A16%3A16.423894%2B00%3A00">Mirror Circuits</a></th>
+    <td>ibm_chicago</td>
+    <td>ibm</td>
+    <td>64 qubits · 4 layers</td>
+    <td class="raw-result"><data value="0.0854">0.0854</data></td>
+    <td>2308.11</td>
+    <td><time datetime="2026-11-19">2026-11-19</time></td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_chicago&amp;results_benchmark=QML+Kernel&amp;results_timestamp=2026-11-19T09%3A16%3A22.393714%2B00%3A00">QML Kernel</a></th>
+    <td>ibm_chicago</td>
+    <td>ibm</td>
+    <td>50 qubits</td>
+    <td class="raw-result"><data value="0.019">0.019</data></td>
+    <td>29.69</td>
+    <td><time datetime="2026-11-19">2026-11-19</time></td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_chicago&amp;results_benchmark=Quantum+Fourier+Transform&amp;results_timestamp=2026-11-19T09%3A16%3A48.458193%2B00%3A00">Quantum Fourier Transform</a></th>
+    <td>ibm_chicago</td>
+    <td>ibm</td>
+    <td>20 qubits</td>
+    <td class="raw-result"><data value="0">0</data></td>
+    <td>Unavailable</td>
+    <td><time datetime="2026-11-19">2026-11-19</time></td>
+  </tr>
+<tr>
+    <th scope="row"><a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_chicago&amp;results_benchmark=WIT&amp;results_timestamp=2026-11-19T09%3A16%3A23.268897%2B00%3A00">WIT</a></th>
+    <td>ibm_chicago</td>
+    <td>ibm</td>
+    <td>7 qubits</td>
+    <td class="raw-result"><data value="0.7041015625">0.7041</data></td>
+    <td>91.12</td>
+    <td><time datetime="2026-11-19">2026-11-19</time></td>
+  </tr></tbody>
+    </table>
+  </div>
+      <p>The raw result is the benchmark’s own score or its individual values, labeled as in the dataset. A normalized run score of 100 matches the benchmark’s reference. Compare scores within the same benchmark, configuration and data series.</p>
+    </section>
+    <section aria-labelledby="devices-heading">
+      <h2 id="devices-heading">Browse by device</h2>
+      <p>Choose a device to see its results. Devices are grouped by the provider used to access them.</p>
+      <dl><dt>aws</dt><dd><a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=aws&amp;results_device=ionq_forte-1">ionq_forte-1</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=aws&amp;results_device=iqm_emerald">iqm_emerald</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=aws&amp;results_device=iqm_garnet">iqm_garnet</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=aws&amp;results_device=rigetti_ankaa-3">rigetti_ankaa-3</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=aws&amp;results_device=rigetti_cepheus-1-108q">rigetti_cepheus-1-108q</a></dd>
+<dt>ibm</dt><dd><a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_boston">ibm_boston</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_brisbane">ibm_brisbane</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_chicago">ibm_chicago</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_fez">ibm_fez</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_kingston">ibm_kingston</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_marrakesh">ibm_marrakesh</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_miami">ibm_miami</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_phoenix">ibm_phoenix</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_pittsburgh">ibm_pittsburgh</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=ibm&amp;results_device=ibm_torino">ibm_torino</a></dd>
+<dt>origin</dt><dd><a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=origin&amp;results_device=72">72</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=origin&amp;results_device=WK_C102-2">WK_C102-2</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=origin&amp;results_device=WK_C180">WK_C180</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=origin&amp;results_device=wukong_102">wukong_102</a>, <a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=origin&amp;results_device=wukong_72">wukong_72</a></dd>
+<dt>quantinuum</dt><dd><a href="../#view=results&amp;results_tab=table&amp;records=latest&amp;results_anchor=table&amp;results_provider=quantinuum&amp;results_device=H2-2">H2-2</a></dd></dl>
+    </section>
+    <h2>About the data</h2>
+    <p>The public dataset is maintained in <a href="https://github.com/unitaryfoundation/metriq-data">metriq-data</a> and released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> except where otherwise noted. The download covers runs dated 2025-09-23 through 2026-11-19 (UTC). The data file was last updated on 2026-11-30. <a href="https://unitaryfoundation.github.io/metriq-data/benchmark.latest.json">Download the benchmark dataset (JSON)</a>.</p>
+    <p>The <a href="https://arxiv.org/abs/2603.08680">Metriq paper (arXiv:2603.08680)</a> explains how the benchmarks are scored. See the <a href="https://unitaryfoundation.github.io/metriq-gym/benchmarks/overview/#available-benchmarks">metriq-gym documentation</a> for benchmark definitions.</p>
+      </main>
+      <footer class="reading-footer">Metriq is maintained by <a href="https://unitary.foundation/">Unitary Foundation</a>.</footer>
+    </div>
+    <script async src="https://plausible.io/js/pa-NZDaKuu7bMzj-XsNC7Z4e.js"></script>
+    <script>
+      window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+      plausible.init();
+    </script>
+  </body>
+</html>
